@@ -7,7 +7,7 @@ function CGPACalculator() {
     "Python",
     "Data Structures",
     "English",
-    "Maths",
+    "Maths", 
   ];
 
   const [grades, setGrades] = useState(Array(subjects.length).fill(""));
